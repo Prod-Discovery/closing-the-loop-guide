@@ -1,1 +1,1 @@
-24e3332264f49aad5ddd15ac3d88d15effdad8f880fe34ae45a27707a2d752d5  closing-the-loop-plugin.zip
+ef3dc1c71059349e23988f1191613947fc865b11a32d4b48c8f29c3f1ae66bbf  closing-the-loop-plugin.zip
